@@ -1,1 +1,1 @@
-# 1ks25ai075-study-guide
+# 1KS25AI075-study-guide
